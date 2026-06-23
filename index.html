@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Personal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="flower flower1"></div>
+    <div class="flower flower2"></div>
+    <div class="flower flower3"></div>
+    <div class="flower flower4"></div>
+    <div class="petal" style="left:10%"></div>
+    <div class="petal" style="left:25%; animation-delay:2s"></div>
+    <div class="petal" style="left:40%; animation-delay:4s"></div>
+    <div class="petal" style="left:60%; animation-delay:1s"></div>
+    <div class="petal" style="left:80%; animation-delay:3s"></div>
+
+    <div class="container">
+        <img src="images/foto saya.png" alt="Foto Saya" class="profile-img">
+
+        <h1>Halo, Saya Oktavia Anggarani Irawan</h1>
+        <p>Selamat datang di website personal saya.</p>
+
+        <a href="biodata.html" class="btn">Lihat Biodata</a>
+    </div>
+    <div id="petals"></div>
+
+    <script>
+    for(let i = 0; i < 40; i++){
+    
+        const petal = document.createElement("div");
+    
+        petal.classList.add("petal");
+    
+        petal.style.left = Math.random() * 100 + "vw";
+    
+        petal.style.animationDuration =
+            (Math.random() * 5 + 5) + "s";
+    
+        petal.style.animationDelay =
+            Math.random() * 5 + "s";
+    
+        petal.style.opacity =
+            Math.random();
+    
+        document.getElementById("petals")
+        .appendChild(petal);
+    }
+    </script>
+</body>
+</html>

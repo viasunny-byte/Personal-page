@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+            <div class="flower flower-left"></div>
+            <div class="flower flower-right"></div>
+        <div class="biodata-container">
+        
+            <h1 class="judul">Biodata Saya</h1>
+        
+            <div class="grid">
+        
+                <div class="card">
+                    <h2>👤 Data Diri</h2>
+                    <p><strong>Nama</strong> : Oktavia Anggarani Irawan</p>
+                    <p><strong>Tempat, Tgl Lahir</strong> : Palembang, 24 Oktober 2005</p>
+                    <p><strong>Alamat</strong> : Perumahan Rajawali Residence</p>
+                    <p><strong>Email</strong> : oktavia.anggarani.irawan@gmail.com</p>
+                </div>
+        
+                <div class="card">
+                    <h2>🎓 Jenjang Pendidikan</h2>
+                    <ul>
+                        <li>SDIT Darussalam</li>
+                        <li>SMP Pusri Palembang</li>
+                        <li>SMA Pusri Palembang</li>
+                        <li>Telkom University</li>
+                    </ul>
+                </div>
+        
+                <div class="card">
+                    <h2>💜 Hobi</h2>
+                    <ul>
+                        <li>Gaming</li>
+                        <li>Memasak</li>
+                        <li>Membaca</li>
+                    </ul>
+                </div>
+        
+                <div class="card">
+                    <h2>⭐ Skill</h2>
+        
+                    <p>HTML</p>
+                    <div class="bar">
+                        <div class="fill html">90%</div>
+                    </div>
+        
+                    <p>CSS</p>
+                    <div class="bar">
+                        <div class="fill css">85%</div>
+                    </div>
+        
+                    <p>JavaScript</p>
+                    <div class="bar">
+                        <div class="fill js">75%</div>
+                    </div>
+        
+                    <p>PHP</p>
+                    <div class="bar">
+                        <div class="fill php">70%</div>
+                    </div>
+                </div>
+        
+            </div>
+        
+            <a href="index.html" class="btn">← Kembali ke Beranda</a>
+        
+        </div>
+        <div id="petals"></div>
+
+        <script>
+        for(let i=0;i<30;i++){
+            const petal=document.createElement("div");
+            petal.classList.add("petal");
+        
+            petal.style.left=Math.random()*100+"vw";
+            petal.style.animationDuration=(Math.random()*5+5)+"s";
+            petal.style.animationDelay=Math.random()*5+"s";
+        
+            document.getElementById("petals").appendChild(petal);
+        }
+        </script>
+</body>
+</html>
